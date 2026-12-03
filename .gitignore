@@ -1,0 +1,10 @@
+build/
+.DS_Store
+.tools/
+art/inbox/*
+!art/inbox/.keep
+
+# raw masters and duplicates: large, not needed to build
+Assets/Rakun Asset Packs/
+art/ref/
+art/*.png

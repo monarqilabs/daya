@@ -1,0 +1,21 @@
+{
+  "walk": {"frames": ["walk_1", "walk_2", "walk_3", "walk_4", "walk_5", "walk_6", "walk_7", "walk_8"], "fps": 10, "loop": true, "stride": 60, "events": {"2": "footstep", "6": "footstep"}, "offsets": [[4.5, -2.6], [1.2, 2.1], [-0.7, -1.1], [-0.4, 0.3], [0.4, -1.2], [0.3, 4.2], [-2.5, -1.9], [-2.8, 0.2]]},
+  "run": {"frames": ["run_1", "run_2", "run_3", "run_4", "run_5", "run_6", "run_7", "run_8"], "fps": 10, "loop": true, "stride": 250},
+  "hop": {"frames": ["hop_1", "hop_2", "hop_3", "hop_4"], "fps": 8, "events": {"1": "takeoff", "3": "land"}, "next": "idle"},
+  "fall": {"frames": ["fall_parachute", "fall_flail"], "fps": 8, "loop": true},
+  "land": {"frames": ["land_squash", "land_dizzy"], "fps": 1.6, "events": {"0": "land"}, "next": "idle"},
+  "stretch": {"frames": ["stretch_stand", "stretch_bow", "stretch_back", "shake"], "fps": 3, "next": "idle"},
+  "fallAsleep": {"frames": ["sleepy", "yawn", "lie_down", "curl"], "fps": 1.2, "next": "sleep"},
+  "wake": {"frames": ["ear_twitch", "wake"], "fps": 1.5, "next": "idle"},
+  "wave": {"frames": ["wave"], "fps": 0.6, "next": "idle"},
+  "petted": {"frames": ["petted"], "fps": 0.7, "next": "hop"},
+  "eat": {"frames": ["eat_1", "eat_2", "eat_3", "eat_4", "eat_5", "eat_4", "eat_5", "eat_6"], "fps": 3, "next": "idle"},
+  "drink": {"frames": ["drink_1", "drink_2", "drink_2", "drink_3", "drink_4"], "fps": 2, "next": "idle"},
+  "eyeBreak": {"frames": ["eyes_cover", "eyes_peek", "eyes_far", "eyes_blink", "eyes_far"], "fps": 0.25, "next": "idle"},
+  "jump": {"frames": ["jump_1", "jump_2", "jump_3", "jump_4", "jump_5", "jump_6"], "fps": 8.57, "events": {"0": "takeoff", "5": "land"}, "next": "idle"},
+  "peek": {"frames": ["peek_1", "peek_2", "peek_3", "peek_4"], "fps": 2, "next": "idle"},
+  "climb": {"frames": ["climb_1", "climb_2", "climb_3", "climb_4"], "fps": 8, "loop": true, "stride": 40},
+  "hang": {"frames": ["hang_1", "hang_2", "hang_3", "hang_4"], "fps": 3},
+  "pullup": {"frames": ["hang_4", "hop_4"], "fps": 4},
+  "turn": {"frames": ["turn_34", "turn_front", "turn_34_left"], "fps": 9}
+}
